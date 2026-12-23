@@ -32,7 +32,7 @@ I turn messy, real-world data into dashboards and forecasts that answer business
 |---|---|---|---|
 | ⚾ **Same Market, Opposite Problems: LA Baseball Attendance Demand** | The Dodgers sell out while the Angels average ~13K empty seats. Identified demand drivers, forecast attendance (24% better than baseline for the Angels), flagged predictable low-demand games, and tested which promotions add fans. | Python · SQL · SQLite · scikit-learn · Power BI · REST APIs | [la-baseball-attendance-demand](https://github.com/MariosGIT3526/la-baseball-attendance-demand) |
 | 🏠 **CT Housing Value Intelligence** | Estimate fair market value from 1.1M+ real-estate transactions and explain *which* factors move price, deployed as an interactive app. | Python · scikit-learn · SHAP · Bayesian tuning · Streamlit | [ct-housing-value-intelligence](https://github.com/MariosGIT3526/ct-housing-intelligence) |
-| 🍷 **Wine Retail Sales & Inventory Insights** *(in progress)* | Which wines drive retail and warehouse revenue, and where inventory is over- or under-stocked compared with sales. | Power BI · DAX · Power Query · public government data | [wine-retail-sales-inventory-insights](https://github.com/MariosGIT3526/wine-retail-sales-inventory-insights) |
+| 🍷 **Wine Inventory & Replenishment Pipeline** *(in progress)* | Which wine items a county alcohol retailer should reorder, hold, or cut. A daily automated pipeline loads public sales and inventory data into a tested star schema, with 50+ data tests and 19 logged data-quality issues. | Python · PostgreSQL · dbt · GitHub Actions · Power BI | [wine-retail-sales-inventory-insights](https://github.com/MariosGIT3526/wine-retail-sales-inventory-insights) |
 
 ---
 
