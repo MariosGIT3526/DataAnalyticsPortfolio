@@ -4,9 +4,9 @@
 
 I turn messy, real-world data into dashboards and forecasts that answer business questions: what drives demand, where revenue is being left on the table, and what to do about it. I'm a Computer Science student (Data Science minor) at CSUSB, building end-to-end projects from API pipelines and SQL cleaning to predictive models and stakeholder-ready Power BI reports.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-222222?logo=githubpages&logoColor=white)](https://mariosgit3526.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marioperez3526)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?logo=gmail&logoColor=white)](mailto:pmario3526@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-222222?logo=githubpages&logoColor=white)](https://mydatafolio.com/p/mario-perez)
 [![Resume](https://img.shields.io/badge/Resume-Download%20PDF-4CAF50?logo=adobeacrobatreader&logoColor=white)](./Mario_Perez_Resume.pdf)
 
 ---
